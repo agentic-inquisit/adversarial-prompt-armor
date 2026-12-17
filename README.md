@@ -21,7 +21,7 @@ To address this prompt brittleness, we introduce two resilience strategies:
 
 
 <p align="center">
-  <img src="assets/image.png" alt="Results chart" width="700">
+  <img src="assets/image.png" alt="Results chart" width="500">
 </p>
 
 <p align="center">
